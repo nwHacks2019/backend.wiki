@@ -82,3 +82,43 @@ Returns all Asks from all users.
 ```
 
 For the possible values of `status`, see [Values](https://github.com/nwHacks2019/backend/wiki/Values).
+
+# Fulfill Ask-Give Matching
+
+## Description
+Sets the status of the Ask (and, if linked, the status of the corresponding Give).
+
+[Example script to call the API](https://github.com/nwHacks2019/backend/blob/master/scripts/api-calls/gives/fulfill-give-status)
+
+## Request
+
+### Method
+`POST`
+
+### Mapping
+`/ask/status`
+
+### JSON Body
+
+```javascript
+{
+  "id": String
+}
+```
+
+## Response
+
+### Codes
+| HTTP Status Code | Meanings |
+| --- | --- |
+| `200 OK` | Updated the status(es) successfully |
+| `500 Internal Server Error` | The server crapped itself |
+
+### JSON body
+```javascript
+{
+  "status": String
+}
+```
+
+For the possible values of `status`, see [Values](https://github.com/nwHacks2019/backend/wiki/Values).
