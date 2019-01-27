@@ -91,7 +91,7 @@ Sets the status of the Ask (and, if linked, the status of the corresponding Give
 
 The resultant status is returned.
 
-[Example script to call the API](https://github.com/nwHacks2019/backend/blob/master/scripts/api-calls/gives/fulfill-ask-status)
+[Example script to call the API](https://github.com/nwHacks2019/backend/blob/master/scripts/api-calls/asks/fulfill-ask-status)
 
 ## Request
 
