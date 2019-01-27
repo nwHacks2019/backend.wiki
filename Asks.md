@@ -21,7 +21,8 @@ Does not need to be unique.
 {
   "user": {
     "name": String,
-    "email": String
+    "email": String,
+    "location": String
   },
   "item": String,
   "quantity": Number
@@ -74,7 +75,8 @@ Returns all Asks from all users.
     "id": String UUID,
     "user": {
       "name": String,
-      "email": String
+      "email": String,
+      "location": String
     }
     "item": String,
     "quantity": Number,
