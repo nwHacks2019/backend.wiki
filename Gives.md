@@ -47,6 +47,8 @@ Does not need to be unique.
 ## Description
 Returns all Gives from all users.
 
+If the Give has been matched or fulfilled, it will have the ID of the corresponding match as well as the name, email, and location of the match.
+
 [Example script to call the API](https://github.com/nwHacks2019/backend/blob/master/scripts/api-calls/gives/get-all-gives)
 
 ## Request
@@ -77,7 +79,10 @@ Returns all Gives from all users.
     "item": String,
     "quantity": Number,
     "status": String,
-    "ask-id": String (Optional)
+    "ask-id": String (Optional),
+    "match-name": String (Optional),
+    "match-email": String (Optional),
+    "match-location": String (Optional)
   }
 ]
 ```
