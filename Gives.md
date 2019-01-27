@@ -71,11 +71,9 @@ Returns all Gives from all users.
   {
     "posted": Number (Unix timestamp)
     "id": String UUID,
-    "user": {
-      "name": String,
-      "email": String,
-      "location": String
-    }
+    "user-name": String,
+    "user-email": String,
+    "user-location": String,
     "item": String,
     "quantity": Number,
     "status": String
