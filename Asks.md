@@ -1,7 +1,7 @@
-# Get the home page
+# Create an Ask
 
 ## Description
-Creates a new ask for a given user.
+Creates a new Ask for a given user.
 
 Does not need to be unique.
 
@@ -40,4 +40,40 @@ POST /ask
 {
   "id": String UUID
 }
+```
+
+# Retrieve all Asks
+
+## Description
+Returns all Asks from all users.
+
+## Request
+
+### Method
+`GET`
+
+### Mapping
+`/ask`
+
+## Response
+
+### Codes
+| HTTP Status Code | Meanings |
+| --- | --- |
+| `200 OK` | Retrieved all Asks successfully |
+| `500 Internal Server Error` | The server crapped itself |
+
+### JSON body
+```javascript
+[ array
+  {
+    "posted": Number (Unix timestamp)
+    "id": String UUID,
+    "seeker": {
+      "email": String
+    }
+    "item": String,
+    "quantity": Number
+  }
+]
 ```
