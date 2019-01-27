@@ -20,7 +20,7 @@ Does not need to be unique.
 ```javascript
 POST /ask
 {
-  "seeker": {
+  "user": {
     "name": String,
     "email": String
   },
@@ -73,7 +73,7 @@ Returns all Asks from all users.
   {
     "posted": Number (Unix timestamp)
     "id": String UUID,
-    "seeker": {
+    "user": {
       "name": String,
       "email": String
     }
