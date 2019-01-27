@@ -77,7 +77,10 @@ Returns all Gives from all users.
       "email": String
     }
     "item": String,
-    "quantity": Number
+    "quantity": Number,
+    "status": String
   }
 ]
 ```
+
+For the possible values of `status`, see [Values](https://github.com/nwHacks2019/backend/wiki/Values).
