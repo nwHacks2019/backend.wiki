@@ -5,7 +5,7 @@ Creates a new Ask for a given user.
 
 Does not need to be unique.
 
-[Example script to call the API](https://github.com/nwHacks2019/backend/blob/master/scripts/create-sample-data)
+[Example script to call the API](https://github.com/nwHacks2019/backend/blob/master/scripts/api-calls/asks/add-ask)
 
 ## Request
 
@@ -48,6 +48,8 @@ POST /ask
 
 ## Description
 Returns all Asks from all users.
+
+[Example script to call the API](https://github.com/nwHacks2019/backend/blob/master/scripts/api-calls/asks/get-all-asks)
 
 ## Request
 
