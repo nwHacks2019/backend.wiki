@@ -47,6 +47,8 @@ Does not need to be unique.
 ## Description
 Returns all Asks from all users.
 
+If the Ask has been matched or fulfilled, it will have the ID of the corresponding match as well as the name, email, and location of the match.
+
 [Example script to call the API](https://github.com/nwHacks2019/backend/blob/master/scripts/api-calls/asks/get-all-asks)
 
 ## Request
@@ -77,7 +79,10 @@ Returns all Asks from all users.
     "item": String,
     "quantity": Number,
     "status": String,
-    "give-id": String (Optional)
+    "give-id": String (Optional),
+    "match-name": String (Optional),
+    "match-email": String (Optional),
+    "match-location": String (Optional)
   }
 ]
 ```
