@@ -18,7 +18,6 @@ Does not need to be unique.
 ### JSON Body
 
 ```javascript
-POST /ask
 {
   "user": {
     "name": String,
