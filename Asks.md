@@ -5,6 +5,8 @@ Creates a new Ask for a given user.
 
 Does not need to be unique.
 
+[Example script to call the API](https://github.com/nwHacks2019/backend/blob/master/scripts/create-sample-data)
+
 ## Request
 
 ### Method
