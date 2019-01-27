@@ -74,6 +74,7 @@ Returns all Asks from all users.
     "posted": Number (Unix timestamp)
     "id": String UUID,
     "seeker": {
+      "name": String,
       "email": String
     }
     "item": String,
