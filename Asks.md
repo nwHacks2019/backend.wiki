@@ -76,7 +76,8 @@ Returns all Asks from all users.
     "user-location": String,
     "item": String,
     "quantity": Number,
-    "status": String
+    "status": String,
+    "give-id": String (Optional)
   }
 ]
 ```
