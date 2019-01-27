@@ -19,9 +19,9 @@ Does not need to be unique.
 
 ```javascript
 {
-  "user-name": String,
-  "user-email": String,
-  "user-location": String,
+  "user_name": String,
+  "user_email": String,
+  "user_location": String,
   "item": String,
   "quantity": Number
 }
@@ -73,16 +73,16 @@ If the Give has been matched or fulfilled, it will have the ID of the correspond
   {
     "posted": Number (Unix timestamp)
     "id": String UUID,
-    "user-name": String,
-    "user-email": String,
-    "user-location": String,
+    "user_name": String,
+    "user_email": String,
+    "user_location": String,
     "item": String,
     "quantity": Number,
     "status": String,
-    "ask-id": String (Optional),
-    "match-name": String (Optional),
-    "match-email": String (Optional),
-    "match-location": String (Optional)
+    "ask_id": String (Optional),
+    "match_name": String (Optional),
+    "match_email": String (Optional),
+    "match_location": String (Optional)
   }
 ]
 ```
