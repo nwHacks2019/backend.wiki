@@ -87,9 +87,11 @@ For the possible values of `status`, see [Values](https://github.com/nwHacks2019
 # Fulfill Ask-Give Matching
 
 ## Description
-Sets the status of the Ask (and, if linked, the status of the corresponding Give).
+Sets the status of the Ask (and, if linked, the status of the corresponding Give) to the value `fulfilled`.
 
-[Example script to call the API](https://github.com/nwHacks2019/backend/blob/master/scripts/api-calls/gives/fulfill-give-status)
+The resultant status is returned.
+
+[Example script to call the API](https://github.com/nwHacks2019/backend/blob/master/scripts/api-calls/gives/fulfill-ask-status)
 
 ## Request
 
