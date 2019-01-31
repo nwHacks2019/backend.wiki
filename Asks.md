@@ -9,7 +9,7 @@ If there exists a Give which:
 * Is currently unmatched (i.e. neither matched nor fulfilled), and
 * Has the same item as this Ask,
 
-Then both this Ask and the Give will have their statuses set to `matched`, and they will be connected such that the Give data will contain the `ask_id` field and the corresponding information of their match, and vice versa.
+Then both this Ask and the Give will have their statuses set to `matched`, and they will be connected such that the Give data will contain the `match_` fields of the corresponding information of their match, and vice versa.
 
 [Example script to call the API](https://github.com/nwHacks2019/backend/blob/master/scripts/api-calls/asks/add-ask)
 
@@ -85,7 +85,7 @@ If the Ask has been matched or fulfilled, it will have the ID of the correspondi
     "item": String,
     "quantity": Number,
     "status": String,
-    "give_id": String (Optional),
+    "match_id": String (Optional),
     "match_name": String (Optional),
     "match_email": String (Optional),
     "match_location": String (Optional)
