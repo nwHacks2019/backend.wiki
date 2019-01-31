@@ -79,7 +79,7 @@ If the Give has been matched or fulfilled, it will have the ID of the correspond
     "item": String,
     "quantity": Number,
     "status": String,
-    "ask_id": String (Optional),
+    "match_id": String (Optional),
     "match_name": String (Optional),
     "match_email": String (Optional),
     "match_location": String (Optional)
