@@ -5,6 +5,12 @@ Creates a new Ask for a given user.
 
 Does not need to be unique.
 
+If there exists a Give which:
+* Is currently unmatched (i.e. neither matched nor fulfilled), and
+* Has the same item as this Ask,
+
+Then both this Ask and the Give will have their statuses set to `matched`, and they will be connected such that the Give data will contain the `ask_id` field and the corresponding information of their match, and vice versa.
+
 [Example script to call the API](https://github.com/nwHacks2019/backend/blob/master/scripts/api-calls/asks/add-ask)
 
 ## Request
