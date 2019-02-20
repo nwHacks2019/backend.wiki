@@ -107,7 +107,7 @@ The resultant status is returned.
 ## Request
 
 ### Method
-`POST`
+`PUT`
 
 ### Mapping
 `/ask/status`
