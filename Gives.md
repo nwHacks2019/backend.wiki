@@ -13,7 +13,7 @@ Does not need to be unique.
 `POST`
 
 ### Mapping
-`/ask`
+`/give`
 
 ### JSON Body
 
